@@ -1,0 +1,41 @@
+
+body {
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+.heading {
+    background-color: #212529;
+    color: white;
+    padding: 12px;
+    font-size: 24px;
+}
+
+textarea {
+    resize: none;
+}
+
+.result {
+    background-color: #6c757d;
+    color: white;
+    padding: 15px;
+    border-radius: 25px;
+    min-height: 50px;
+    word-wrap: break-word;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #212529;
+    color: white;
+}
